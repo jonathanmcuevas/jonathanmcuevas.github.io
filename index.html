@@ -91,6 +91,15 @@
       <li>Oscilloscope measurement and diagnosis of total harmonic distortion (THD) in the output</li>
     </ul>
 
+    <h3>3-Way Passive Audio Crossover Network</h3>
+    <p>Designed the filter network that splits an audio signal into low, mid, and high bands for a woofer, midrange, and tweeter — the signal-side design work behind speaker builds like the Ammobox.</p>
+    <ul>
+      <li>Crossover frequencies at 100 Hz and 2.5 kHz driving three 8Ω loads</li>
+      <li>2nd-order passive filters for woofer and tweeter; cascaded 4th-order band-pass for the midrange</li>
+      <li>Component values calculated so adjacent filters intersect at -6 dB, keeping the summed response flat at 0 dB across the spectrum</li>
+      <li>Transfer functions derived by hand, verified in LTspice simulation and MATLAB Bode analysis</li>
+    </ul>
+
     <h3>Electrical Robot Lamp</h3>
     <p>Functional desk lamp and charging station built entirely from electrical components.</p>
     <ul>
